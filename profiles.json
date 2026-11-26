@@ -1,0 +1,44 @@
+{
+  "tanish": {
+    "resume_path": "resume.pdf",
+    "name": "Tanish Kumar Gaur",
+    "email": "tanishgaur100@gmail.com",
+    "phone": "6263982860",
+    "exp_years": 2,
+    "locations": ["Indore", "Bengaluru", "Pune", "Mumbai"],
+    "country": "India",
+    "remote_only": false,
+    "roles": ["devops engineer", "software engineer"],
+    "timeframe": "2",
+    "use_it_portals": true,
+    "use_aggregators": true,
+    "use_remote_boards": false,
+    "top_n": 50,
+    "min_score":50,
+    "notice_period": "30 days",
+    "current_ctc": "400000",
+    "expected_ctc": "950000",
+    "linkedin": "",
+    "github": "",
+    "experience": [
+      {
+        "company": "Tata Consultancy Services",
+        "title": "DevOps Engineer",
+        "start_month": "March",
+        "start_year": "2025",
+        "end_month": "",
+        "end_year": "",
+        "is_current": true
+      },
+      {
+        "company": "Chakravue",
+        "title": "DevOps Engineer",
+        "start_month": "November",
+        "start_year": "2024",
+        "end_month": "February",
+        "end_year": "2025",
+        "is_current": false
+      }
+    ]
+  }
+}
